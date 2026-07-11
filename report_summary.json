@@ -1,0 +1,131 @@
+{
+  "business_problem": "A mid-size online retailer needs visibility into revenue trends, product/category/region performance, and customer value segments to guide marketing spend and inventory planning.",
+  "data_cleaning": {
+    "raw_rows": 9180,
+    "duplicates_removed": 180,
+    "bad_dates_removed": 0,
+    "returns_separated": 127,
+    "price_outliers_corrected": 34,
+    "missing_region_filled": 461,
+    "missing_discount_filled": 729,
+    "clean_rows": 8873,
+    "pct_retained": 96.7
+  },
+  "kpis": {
+    "total_revenue": 486767.19,
+    "total_orders": 8873,
+    "avg_order_value": 54.86,
+    "total_customers": 1069,
+    "returns_value": 9023.28,
+    "return_rate_pct": 1.41
+  },
+  "best_month": {
+    "month": "May 2025",
+    "revenue": 44607.89
+  },
+  "top_products": {
+    "Camping Tent": 68335.44,
+    "Smartwatch": 46757.4,
+    "Winter Jacket": 35843.02,
+    "Air Fryer": 33247.84,
+    "Dumbbell Set": 31432.41,
+    "Coffee Maker": 24919.85,
+    "Running Shoes": 23709.11,
+    "Denim Jacket": 22460.67,
+    "Wireless Earbuds": 18683.76,
+    "Non-stick Pan Set": 17217.67
+  },
+  "category_share": {
+    "Sports & Outdoors": 24.1,
+    "Home & Kitchen": 21.3,
+    "Electronics": 20.9,
+    "Apparel": 20.4,
+    "Books": 6.9,
+    "Beauty": 6.4
+  },
+  "region_revenue": {
+    "East": 102886.12,
+    "West": 91047.72,
+    "North": 90728.7,
+    "Central": 89882.48,
+    "South": 87423.33
+  },
+  "rfm_segments": [
+    {
+      "segment": "Champions",
+      "customers": 326,
+      "pct_customers": 30.5,
+      "pct_revenue": 74.0
+    },
+    {
+      "segment": "Loyal Customers",
+      "customers": 204,
+      "pct_customers": 19.1,
+      "pct_revenue": 12.7
+    },
+    {
+      "segment": "Potential Loyalists",
+      "customers": 215,
+      "pct_customers": 20.1,
+      "pct_revenue": 7.8
+    },
+    {
+      "segment": "At Risk",
+      "customers": 214,
+      "pct_customers": 20.0,
+      "pct_revenue": 4.4
+    },
+    {
+      "segment": "Lost / Dormant",
+      "customers": 110,
+      "pct_customers": 10.3,
+      "pct_revenue": 0.9
+    }
+  ],
+  "discount_bands": [
+    {
+      "discount_pct": "0%",
+      "orders": 6455,
+      "avg_order_value": 56.14
+    },
+    {
+      "discount_pct": "1-5%",
+      "orders": 808,
+      "avg_order_value": 52.65
+    },
+    {
+      "discount_pct": "6-10%",
+      "orders": 810,
+      "avg_order_value": 54.35
+    },
+    {
+      "discount_pct": "11-15%",
+      "orders": 456,
+      "avg_order_value": 47.26
+    },
+    {
+      "discount_pct": "16%+",
+      "orders": 344,
+      "avg_order_value": 47.28
+    }
+  ],
+  "payment_mix": {
+    "Debit Card": 1551,
+    "Credit Card": 1489,
+    "Wallet": 1473,
+    "Net Banking": 1457,
+    "Cash on Delivery": 1454,
+    "UPI": 1449
+  },
+  "cleaning_log": [
+    "Raw rows loaded: 9180",
+    "Exact duplicate rows removed: 180",
+    "Rows with unparseable dates dropped: 0",
+    "Return transactions (negative quantity) separated out: 127",
+    "Price entry-error outliers corrected: 34",
+    "Missing region values filled as 'Unknown': 461",
+    "Missing discount values assumed 0% and filled: 729",
+    "Clean rows remaining: 8873 (96.7% of raw rows retained)",
+    "KPIs: {'total_revenue': np.float64(486767.19), 'total_orders': 8873, 'avg_order_value': np.float64(54.86), 'total_customers': 1069, 'returns_value': np.float64(9023.28), 'return_rate_pct': np.float64(1.41)}"
+  ]
+}
